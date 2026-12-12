@@ -1,36 +1,58 @@
-# LAPORAN UTS KEAMANAN PERANGKAT LUNAK
+# PENGUJIAN SERANGAN KEAMANAN OWASP JUICE SHOP
 
-## Pengujian Keamanan Aplikasi OWASP Juice Shop
+## Laporan Ujian Tengah Semester (UTS) Keamanan Perangkat Lunak
 
-**Disusun oleh:**
-- Nama: Elsa Wulandari
-- NIM: 6304240036
-- Kelas: RPL 5B
-- Program Studi: D4 Rekayasa Perangkat Lunak
-- Jurusan: Teknik Informatika
-
-**Dosen Pengampu:**  
-Muhammad Asep Subandri, M.Kom
+### Identitas Mahasiswa
+- **Nama:** Elsa Wulandari
+- **NIM:** 6304240036
+- **Kelas:** RPL 5B
+- **Program Studi:** D4 Rekayasa Perangkat Lunak
+- **Dosen Pengampu:** Muhammad Asep Subandri, M.Kom
 
 ## Deskripsi
+Repository ini berisi dokumentasi pengujian serangan keamanan pada aplikasi OWASP Juice Shop. Pengujian dilakukan untuk mengidentifikasi kerentanan keamanan, melihat respons aplikasi terhadap berbagai teknik serangan, serta menganalisis hasil pengujian.
 
-Repository ini berisi laporan Ujian Tengah Semester (UTS) mata kuliah Keamanan Perangkat Lunak dengan objek pengujian OWASP Juice Shop.
+## Jenis Pengujian Serangan
+Pengujian mencakup 25 skenario keamanan, di antaranya:
 
-Pengujian dilakukan untuk mengetahui kerentanan keamanan aplikasi serta menganalisis hasil pengujian dan memberikan rekomendasi perbaikan.
+1. SQL Injection
+2. Broken Access Control
+3. Cross-Site Scripting (XSS)
+4. Directory Listing
+5. IDOR (Insecure Direct Object Reference)
+6. Sensitive Information Disclosure
+7. Security Misconfiguration
+8. Session Management
+9. Cross-Site Request Forgery (CSRF)
+10. DOM-based XSS
+11. Password Strength
+12. CAPTCHA
+13. Security Headers
+14. Rate Limiting
+15. NoSQL Injection
+16. Input Validation
+17. XML External Entity (XXE)
+18. API Documentation Exposure
+
+Pengujian lainnya dan hasil lengkapnya dijelaskan dalam laporan PDF.
 
 ## Isi Repository
 
-1. **ELSAWULANDARI(6304240036) UTS KEAMANAN PERANGKAT LUNAK.pdf**  
-   Berisi laporan lengkap pengujian keamanan aplikasi OWASP Juice Shop.
+- **ELSAWULANDARI(6304240036) UTS KEAMANAN PERANGKAT LUNAK.pdf**  
+  Laporan lengkap berisi tujuan, langkah pengujian, hasil, analisis, dan rekomendasi perbaikan.
 
-2. **Bukti-Pengujian/**  
-   Berisi screenshot bukti pengujian keamanan aplikasi.
+- **Bukti-Pengujian/**  
+  Berisi screenshot bukti pelaksanaan pengujian serangan.
 
-## Objek Pengujian
-
+## Target Pengujian
 - Aplikasi: OWASP Juice Shop
-- Target pengujian: `http://localhost:3000`
+- URL: `http://localhost:3000`
 
-## Hasil Pengujian
+## Tujuan
+- Mengidentifikasi kerentanan keamanan aplikasi.
+- Menguji respons aplikasi terhadap berbagai serangan.
+- Mengetahui kelemahan pengamanan aplikasi.
+- Memberikan rekomendasi perbaikan berdasarkan hasil pengujian.
 
-Pengujian mencakup 25 skenario keamanan, antara lain SQL Injection, Cross-S
+## Penutup
+Repository ini dibuat sebagai dokumentasi pelaksanaan UTS mata kuliah Keamanan Perangkat Lunak dengan objek pengujian OWASP Juice Shop.
